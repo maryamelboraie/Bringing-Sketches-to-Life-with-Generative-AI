@@ -1,0 +1,11 @@
+torch>=2.1
+diffusers>=0.30
+transformers>=4.40
+accelerate>=0.30
+safetensors
+opencv-python
+pillow
+numpy
+pandas
+gradio>=4.0
+matplotlib
